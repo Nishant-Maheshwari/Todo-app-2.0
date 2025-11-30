@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>hey</h1>
+  <div class="inputElment"></div>
+  <button class="elements">Add elemnts</button>
+  <script>
+  let array = ['fruit','vegetable','dairy','meat','fruits'];
+  
+  let filteredArray = array.filter((item)=>{
+    return item.includes('fr')
+  })
+  console.log(filteredArray);
+  
+    
+  </script>
+</body>
+</html> 
+<!-- /////selectors/////
+let mainDiv = document.querySelector('.mainDiv'); 
+let nameInput = document.querySelector('.taskName');
+let dateInput = document.querySelector('.taskDate');
+let addTaskButton = document.querySelector('.addTask')
+let taskDisplay = document.createElement('div') 
+document.body.append(taskDisplay)
+
+
+let taskList = [];
+function addTask(){
+  let name = nameInput.value;
+  let date = dateInput.value;
+  taskList.push({
+    name,date,
+    completed:false
+  })  
+ renderTasks()//this will call the render function to update the display
+}
+
+addTaskButton.addEventListener('click',addTask) 
+// this function will create the html to be inserted in render function for each task
+function createHTML(tasks , index){
+  let name = tasks.name;
+  let date = tasks.date;
+  let isdone = tasks.completed ? '✔️' : '❌';
+return `<h3>${name}  ${date}</h3>
+<button onclick = "deleteTask(${index})">Delete</button>
+<button>check</button>`//the passed index in renderTasks function will help identify which task to delete and check
+} 
+
+function markedAsDone(index){
+taskList[index].completed = !taskList[index].completed
+}
+function renderTasks(){
+ let html = ""
+ // this will loop through the task list and create html for each task to help diplay it seprately
+ taskList.forEach((tasks,index)=>{
+html += createHTML(tasks,index) //index is passed to identify which task to delete
+ })
+ taskDisplay.innerHTML = html;
+}
+
+function deleteTask (index){
+  taskList.splice(index,1)
+  renderTasks()
+}; -->

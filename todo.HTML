@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<h1>Todo List</h1>
+
+<div class="mainDiv">
+  <input type="text" class="search" placeholder="Search Item">
+  <button class="searchTask">search</button>
+  <input  placeholder="Write task" type="text" class="taskName">
+  <input type="date" class="taskDate">
+  <select class="taskCategory">
+    <option value="" disabled selected hidden>Select category</option>
+    <option value="Work">Work</option>
+    <option value="Home">Home</option>
+    <option value="School">School</option>
+    <option value="Personal">Personal</option>
+  </select>
+
+  <button class="addTask">Add task</button>  
+
+  <div class="taskDisplayHTML"></div>
+
+ 
+</div>
+ <div class = "categoryDiv">
+    <select class="taskCategoryFilter">
+      <option value="" disabled selected hidden>category List</option>
+      <option value="Work">Work</option>
+      <option value="Home">Home</option>
+      <option value="School">School</option>
+    <option value="Personal">Personal</option>
+    
+  </select> 
+  <h1>List</h1>
+
+  <div class="filteredCategory"></div>
+    
+  </div>  
+  <script src="todo.js"></script>
+</body>
+</html>
