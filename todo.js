@@ -37,11 +37,104 @@ if (!name || !date) {
   nameInput.value = '';
   dateInput.value = '';
 
-  
+  // taskSorting()
   renderTasks(); // update display
   showNotification(taskList.length - 1,'Task added successfully!...')
   
-}
+} 
+
+
+// function taskSorting(){
+//   let workTask = taskList.filter((task)=> task.Category === "Work");
+//   let schoolTask = taskList.filter((task)=> task.Category === "School");
+//   let homeTask = taskList.filter((task)=> task.Category === "Home");
+//   let personelTask = taskList.filter((task)=> task.Category === "Personal");
+
+// function taskCategoryFiltering(){
+//   let selected = taskCategoryFilter.value
+//   let html = ''; 
+//   if(selected === 'Work'){
+//     html = ``;
+//     workTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })}
+//   if(selected === 'School'){
+//     html = ``;
+//     schoolTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })}
+//   if(selected === 'Home'){
+//     html = ``;
+//     homeTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })}
+//   if(selected === 'Personal'){
+//     html = ``;
+//     personelTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })} 
+//     filteredCategoryDiv.innerHTML = html
+//   } 
+//   taskCategoryFilter.addEventListener('change',taskCategoryFiltering) 
+// }
+
+// function taskSorting(){
+//   let workTask = [];
+//   let schoolTask = [];
+//   let homeTask = [];
+//   let personelTask = [];
+
+//   taskList.forEach((task,index)=>{
+
+//  if(task.Category === "Work"){
+//  workTask.push(task)
+//  }
+//  else if
+//  (task.Category === "School"){
+//  schoolTask.push(task)
+//  }
+//  else if
+//  (task.Category === "Home"){
+//   homeTask.push(task)
+//  }
+//  else if
+//  (task.Category === "Personal"){
+//   personelTask.push(task)
+//  }
+//   })
+
+// function taskCategoryFiltering(){
+//   let selected = taskCategoryFilter.value
+//   let html = ''; 
+//   if(selected === 'Work'){
+//     html = ``;
+//     workTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })}
+//   if(selected === 'School'){
+//     html = ``;
+//     schoolTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })}
+//   if(selected === 'Home'){
+//     html = ``;
+//     homeTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })}
+//   if(selected === 'Personal'){
+//     html = ``;
+//     personelTask.forEach((task,index)=>{
+//     html += createHTML(task,index)
+//     })} 
+//     filteredCategoryDiv.innerHTML = html
+//   } 
+//   taskCategoryFilter.addEventListener('change',taskCategoryFiltering) 
+// }
+
+
+
+
+
 
 function taskCategoryFiltering(){
   let selected = taskCategoryFilter.value;
