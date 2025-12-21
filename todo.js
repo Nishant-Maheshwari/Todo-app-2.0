@@ -186,7 +186,7 @@ function createHTML(task, index) {
   }
 
   return `
-  <div class = "taskItem-container-${index}">
+  <div class = "taskItem taskItem-container-${index}">
     <div>${name}</div> 
     <div>${date}</div>
     <div>category:${Category}</div>

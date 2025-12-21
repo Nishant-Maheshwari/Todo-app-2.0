@@ -1,53 +1,116 @@
 
 body {
-  font-family: Arial, sans-serif;
-  background: #f7f7f7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e6f4ea; /* Light green background */
+  color: #2e4d32; /* Dark green text */
+  margin: 0;
   padding: 20px;
-}
-.heading {
-  text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 20px;
-} 
-.mainDiv {
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
-  width: 350px;
-  margin: auto;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
- 
-.categoryDiv {
-  width: 350px;
-  background: white;
-  padding: 20px;
-  margin: 20px auto;
-  border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-input, select {
-  width: 100%;
-  padding: 10px;
-  margin: 8px 0;
-  border: 1px solid #ccc;
+
+.heading {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: #1b3b1b;
+}
+
+
+.mainDiv, .categoryDiv {
+  background-color: #d4edd6; /* Soft green container */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+input[type="text"], input[type="date"], select {
+  padding: 8px 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #a6d8a8;
   border-radius: 5px;
-  font-size: 1rem;
+  background-color: #f0f9f0;
+  color: #2e4d32;
+  font-size: 0.9rem;
+}
+
+input::placeholder {
+  color: #7ea77e;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #7fc27f;
 }
 
 button {
-  width: 100%;
-  padding: 10px;
-  margin-top: 10px;
-  border: none;
-  background: #4CAF50;
-  color: white;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: 1px solid #7fc27f;
   border-radius: 5px;
   cursor: pointer;
-  font-size: 1rem;
+  background-color: #7fc27f;
+  color: #fff;
+  transition: transform 0.1s;
 }
 
-button:hover {
-  background: #45a049;
+button:active {
+  transform: scale(0.95);
 }
+
+
+.taskItem button {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  margin: 2px;
+}
+
+
+.taskItem {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #a6d8a8;
+  border-radius: 6px;
+  background-color: #f0f9f0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.taskItem > div:first-child {
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.taskItem div {
+  margin: 2px 0;
+}
+
+
+.taskItem button {
+  align-self: flex-start;
+  margin-top: 5px;
+}
+
+
+[class^="notification-"] {
+  font-size: 0.75rem;
+  color: #2e7d32;
+  margin-top: 5px;
+}
+
+
+.sortingH1 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+
+.filteredCategory {
+  margin-top: 10px;
+}
+
+
